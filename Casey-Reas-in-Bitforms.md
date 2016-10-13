@@ -17,3 +17,6 @@ Oct 3rd, 2016
 
       However, I read lots of interesting books in Steve’s office. Frankly, there are plenty of greater artworks in Reas’s books. I asked Steve why he picked up those four art works. He said one of them is an older artwork that Reas made, which he wanted to make a contrast between three other newest works to show what processing can do in different period. I guess I can tell after I learn processing very well.
   
+![](https://66.media.tumblr.com/242852e641090cf0ad01b1548477c24d/tumblr_inline_oetasjpaIL1swlmn8_540.jpg)
+![](https://67.media.tumblr.com/0263d46e95f42d2f12f3703014ff927e/tumblr_inline_oetaspBSIO1swlmn8_540.jpg)
+![](https://66.media.tumblr.com/664a6aba0cbe6f3f7bb34ab7d05612e1/tumblr_inline_oetasvRAE31swlmn8_540.jpg)
