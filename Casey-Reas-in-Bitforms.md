@@ -3,7 +3,7 @@ Professor: Allison Berkoy
 Languages Fall 2016
 Oct 3rd, 2016
 
-                                          Casey Reas in Bitforms
+                                      Casey Reas in Bitforms
 
       
 Actually, 
@@ -14,7 +14,7 @@ There are so many amazing paintings and motion graphs that Reas painted constant
 
 ![](https://67.media.tumblr.com/0f30bf97656072159368923ab8ac3472/tumblr_inline_oetapkmDsm1swlmn8_540.jpg)
 
-      In the beginning, I can’t get them at all. Honestly, for me it seems like several giant 
+In the beginning, I can’t get them at all. Honestly, for me it seems like several giant 
 beautiful screen safer. But when I walk in to the office of Steve I saw multiple different artworks 
 of Reas, such as a digital collage of real-time pictures that download from facebook. I was wandering 
 that what kind of pictures he selects and why he twists them like many brooks. I supposed to talk with 
