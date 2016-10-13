@@ -20,7 +20,8 @@ picture with him… so sad.
 ![](https://68.media.tumblr.com/8437c48a60ff9626137cc09b7aa16d86/tumblr_inline_oetar986F91swlmn8_540.jpg)
 ![](https://66.media.tumblr.com/f8ef3ccefed39a225b961c7407142c8a/tumblr_inline_oetarf7mtk1swlmn8_540.jpg)
 
-      However, I read lots of interesting books in Steve’s office. Frankly, there are plenty of 
+      However, I read lots of interesting books in Steve’s office. Frankly, there are
+ plenty of 
 greater artworks in Reas’s books. I asked Steve why he picked up those four art works. He said one 
 of them is an older artwork that Reas made, which he wanted to make a contrast between three other 
 newest works to show what processing can do in different period. I guess I can tell after I learn 
