@@ -5,7 +5,10 @@ Oct 3rd, 2016
 
                                           Casey Reas in Bitforms
 
-      Actually, I don’t know why Steve, who is the curator of Bitforms gallery, chose those four similar artworks in this exhibition. In terms of form, composition, colors, and shapes they seems like a series. There are so many amazing paintings and motion graphs that Reas painted constantly, but why those four woks? Maybe he used some new technology in processing? Or he created some new efficient functions that convey the same image by less code? I still don’t know specifically. 
+      Actually, 
+I don’t know why Steve, who is the curator of Bitforms gallery, chose those four similar artworks
+ in this exhibition. In terms of form, composition, colors, and shapes they seems like a series. 
+There are so many amazing paintings and motion graphs that Reas painted constantly, but why those four woks? Maybe he used some new technology in processing? Or he created some new efficient functions that convey the same image by less code? I still don’t know specifically. 
       Why some of the work was projected on a TV, and some of them was presented on a whole wall by projector. Maybe they want to make artworks showed differently? And let spectators take pictures of themselves involving into the motion graph like this.
 
 ![](https://67.media.tumblr.com/0f30bf97656072159368923ab8ac3472/tumblr_inline_oetapkmDsm1swlmn8_540.jpg)
