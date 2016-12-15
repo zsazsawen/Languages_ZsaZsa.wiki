@@ -6,7 +6,7 @@ Smile
 
 Zsa Zsa Wen 2016
 
-Smile is a machine that can shape humans' behaviors. It reflects people's smile in positive and negative way randomly. I was inspired by consumerism. This society is full of consumerism. Advertisements, medias shape audiences' mind, so that people's consuming behaviors are controlled by them. This machine representatives an opposite power by sharing goods for a spiritual, emotional reason. By doing so, my viewers will smile more or less in the future, because this machine put a mind set into participators' brain. I shape Smile, Smile shapes others.
+Smile is a machine that can shape humans' behaviors. It reflects people's smile in positive and negative way randomly. I was inspired by consumerism. This society is full of consumerism. Advertisements, medias shape audiences' mind, so that people's consuming behaviors are controlled by them. This machine represents an opposite power by sharing goods for a spiritual, emotional reason. By doing so, my viewers will smile more or less in the future, because this machine put a mind set into participators' brain. I shape Smile, Smile shapes others.
 
 
 [Video on Vimeo](https://vimeo.com/195739202)
