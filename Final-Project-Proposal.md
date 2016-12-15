@@ -4,7 +4,7 @@ This is an interactive installation, including 3 parts: Laptop with processing a
 width: 24 inches 
 height: 90.5 inches
 
-![](https://www.dropbox.com/s/diiyyhg36u3cxsb/Smile%20to%20me_Zsa%20Zsa.jpg?dl=0)
+[Image_Sketch](https://www.dropbox.com/s/hko4jn8pm8bspn9/Smile_sktch.jpg?dl=0)
 
 1.	First user need to stick four red spots on their face.
 
